@@ -1,0 +1,182 @@
+export type SupportedLanguage = 'en' | 'ta';
+
+export const translations = {
+  en: {
+    // Brand & Platform
+    platformName: 'SurgiWise',
+    platformTagline: 'Care Continuity Platform',
+    demoModeNotice: 'Demo Simulation Mode — Multi-Tenant Clinical Environment',
+    demoNoticeSub: 'Sample fictional data for demonstration only. Not connected to live clinical systems.',
+    currentOrg: 'CURRENT ORGANIZATION',
+    activeRole: 'ACTIVE ROLE',
+    switchOrg: 'Switch Hospital',
+    switchRole: 'Switch Role',
+    
+    // Navigation
+    navOverview: 'Overview',
+    navPatients: 'Patients',
+    navEpisodes: 'Care Episodes',
+    navPlans: 'Recovery Plans',
+    navAppointments: 'Appointments',
+    navAlerts: 'Alerts',
+    navCareTeam: 'Care Team',
+    navSettings: 'Settings',
+    navDailyCheckin: 'Daily Check-in',
+    navMyRecovery: 'My Recovery',
+    navMyMedicines: 'My Medicines',
+    navInstructions: 'Recovery Guidelines',
+    navInvitations: 'Invitations',
+    navOrganizations: 'Hospital Tenants',
+    navReports: 'Hospital Reports',
+    navRehabPrograms: 'Rehab Programs',
+    navSignOut: 'Sign Out',
+    
+    // Actions & Buttons
+    btnEnrollPatient: 'Enroll New Patient',
+    btnCreateEpisode: 'Create Care Episode',
+    btnUploadDischarge: 'Upload Discharge Summary',
+    btnReviewDraft: 'Review Draft Plans',
+    btnApprovePlan: 'Approve Plan',
+    btnScheduleAppt: 'Schedule Appointment',
+    btnReschedule: 'Reschedule',
+    btnCancelAppt: 'Cancel Visit',
+    btnAddClinicalNote: 'Add Clinical Note',
+    btnInviteClinician: 'Invite Clinician',
+    btnContactPatient: 'Contact Patient',
+    btnAcknowledgeAlert: 'Acknowledge',
+    btnResolveAlert: 'Resolve Alert',
+    btnSavePreferences: 'Save Preferences',
+    btnCancel: 'Cancel',
+    btnConfirm: 'Confirm & Proceed',
+    btnSignIn: 'Sign In',
+    btnAcceptInvite: 'Accept Invitation & Create Account',
+    btnSearchPlaceholder: 'Search patients, MRN, or procedures...',
+
+    // Dashboard Cards & Headers
+    statTotalPatients: 'Total Patients',
+    statActiveEpisodes: 'Active Care Episodes',
+    statPendingApprovals: 'Pending Plan Approvals',
+    statOpenAlerts: 'Open Clinical Alerts',
+    sectionAlertsFeed: 'Clinical Alert Triage',
+    sectionRecentActivity: 'Recent Patient Activity',
+    sectionUpcomingAppts: 'Upcoming Consultations & Visits',
+    sectionRehabNetwork: 'Rehabilitation Network',
+    
+    // Role Titles
+    roleDoctor: 'Doctor / Surgeon',
+    roleHospitalAdmin: 'Hospital Administrator',
+    rolePatient: 'Patient',
+    roleCaregiver: 'Caregiver',
+    roleTherapist: 'Rehab Therapist',
+    roleSuperAdmin: 'Platform Super Admin',
+
+    // Settings
+    settingsAppearance: 'Appearance & Display',
+    settingsTheme: 'Theme Mode',
+    settingsThemeLight: 'Light Mode',
+    settingsThemeDark: 'Dark Mode',
+    settingsFontSize: 'Font Size',
+    settingsFontNormal: 'Standard',
+    settingsFontLarge: 'Large (High Legibility)',
+    settingsLanguage: 'Language Preference',
+    settingsNotifications: 'Notification Preferences',
+    settingsOrgProfile: 'Hospital Organization Profile',
+    settingsAccountSecurity: 'Account & Credentials',
+    
+    // Status
+    statusActive: 'Active',
+    statusPending: 'Pending Approval',
+    statusCompleted: 'Completed',
+    statusHighRisk: 'High Risk',
+    statusNormal: 'Normal'
+  },
+  ta: {
+    // Brand & Platform
+    platformName: 'சர்ஜிவைஸ் (SurgiWise)',
+    platformTagline: 'தொடர் மருத்துவப் பராமரிப்பு தளம்',
+    demoModeNotice: 'மாதிரி செயல்முறை முறைமை — பல மருத்துவமனை மாதிரி சூழல்',
+    demoNoticeSub: 'மாதிரி புனைகதை தகவல்கள் மட்டுமே. நேரடி மருத்துவ அமைப்புகளுடன் இணைக்கப்படவில்லை.',
+    currentOrg: 'தற்போதைய மருத்துவமனை',
+    activeRole: 'தற்போதைய பங்கு',
+    switchOrg: 'மருத்துவமனையை மாற்றுக',
+    switchRole: 'பங்கை மாற்றுக',
+    
+    // Navigation
+    navOverview: 'மேற்பார்வை',
+    navPatients: 'நோயாளிகள்',
+    navEpisodes: 'சிகிச்சை நிகழ்வுகள்',
+    navPlans: 'மீட்புத் திட்டங்கள்',
+    navAppointments: 'சந்திப்புகள்',
+    navAlerts: 'அவசர எச்சரிக்கைகள்',
+    navCareTeam: 'பராமரிப்புக் குழு',
+    navSettings: 'அமைப்புகள்',
+    navDailyCheckin: 'தினசரி பரிசோதனை',
+    navMyRecovery: 'எனது உடல்நலம்',
+    navMyMedicines: 'எனது மருந்துகள்',
+    navInstructions: 'மீட்பு வழிகாட்டுதல்கள்',
+    navInvitations: 'அழைப்புகள்',
+    navOrganizations: 'மருத்துவமனைகள் பட்டியல்',
+    navReports: 'அறிக்கைகள்',
+    navRehabPrograms: 'உடற்பயிற்சி சிகிச்சை',
+    navSignOut: 'வெளியேறு',
+    
+    // Actions & Buttons
+    btnEnrollPatient: 'புதிய நோயாளி பதிவு',
+    btnCreateEpisode: 'புதிய சிகிச்சை நிகழ்வு',
+    btnUploadDischarge: 'வெளியேற்ற சுருக்கம் பதிவேற்றுக',
+    btnReviewDraft: 'வரைவுத் திட்டங்களை மதிப்பாய்வு செய்க',
+    btnApprovePlan: 'திட்டத்திற்கு ஒப்புதல் அளி',
+    btnScheduleAppt: 'சந்திப்பு பதிவு செய்க',
+    btnReschedule: 'நேரம் மாற்றுக',
+    btnCancelAppt: 'சந்திப்பை ரத்து செய்க',
+    btnAddClinicalNote: 'மருத்துவக் குறிப்பு சேர்க்க',
+    btnInviteClinician: 'மருத்துவர் / பணியாளரை அழைக்க',
+    btnContactPatient: 'நோயாளியைத் தொடர்பு கொள்க',
+    btnAcknowledgeAlert: 'ஏற்றுக்கொள்',
+    btnResolveAlert: 'தீர்க்கப்பட்டதாகக் குறி',
+    btnSavePreferences: 'மாற்றங்களைச் சேமி',
+    btnCancel: 'ரத்து செய்க',
+    btnConfirm: 'உறுதி செய்து தொடர்க',
+    btnSignIn: 'உள்நுழைக',
+    btnAcceptInvite: 'அழைப்பை ஏற்று கணக்கை உருவாக்கு',
+    btnSearchPlaceholder: 'நோயாளிகள், MRN அல்லது அறுவைசிகிச்சை தேடுக...',
+
+    // Dashboard Cards & Headers
+    statTotalPatients: 'மொத்த நோயாளிகள்',
+    statActiveEpisodes: 'தீவிர சிகிச்சை நிகழ்வுகள்',
+    statPendingApprovals: 'நிலுவையில் உள்ள ஒப்புதல்கள்',
+    statOpenAlerts: 'திறந்த எச்சரிக்கைகள்',
+    sectionAlertsFeed: 'மருத்துவ எச்சரிக்கை முன்னுரிமை',
+    sectionRecentActivity: 'சமீபத்திய நோயாளி செயல்பாடுகள்',
+    sectionUpcomingAppts: 'வரவிருக்கும் மருத்துவ சந்திப்புகள்',
+    sectionRehabNetwork: 'உடற்பயிற்சி சிகிச்சை வலையமைப்பு',
+    
+    // Role Titles
+    roleDoctor: 'மருத்துவர் / அறுவைசிகிச்சை நிபுணர்',
+    roleHospitalAdmin: 'மருத்துவமனை நிர்வாகி',
+    rolePatient: 'நோயாளி',
+    roleCaregiver: 'பராமரிப்பாளர்',
+    roleTherapist: 'உடற்பயிற்சி சிகிச்சையாளர்',
+    roleSuperAdmin: 'தள முதன்மை நிர்வாகி',
+
+    // Settings
+    settingsAppearance: 'தோற்றம் மற்றும் காட்சி',
+    settingsTheme: 'வண்ண முறைமை',
+    settingsThemeLight: 'வெளிச்ச முறைமை',
+    settingsThemeDark: 'இருண்ட முறைமை',
+    settingsFontSize: 'எழுத்துரு அளவு',
+    settingsFontNormal: 'வழக்கமான அளவு',
+    settingsFontLarge: 'பெரிய எழுத்துரு',
+    settingsLanguage: 'மொழி விருப்பம்',
+    settingsNotifications: 'அறிவிப்பு விருப்பங்கள்',
+    settingsOrgProfile: 'மருத்துவமனை விபரங்கள்',
+    settingsAccountSecurity: 'கணக்கு மற்றும் பாதுகாப்பு',
+    
+    // Status
+    statusActive: 'செயலில் உள்ளது',
+    statusPending: 'ஒப்புதலுக்கு காத்திருக்கிறது',
+    statusCompleted: 'நிறைவடைந்தது',
+    statusHighRisk: 'அதிக ஆபத்து',
+    statusNormal: 'சாதாரணமானது'
+  }
+};
